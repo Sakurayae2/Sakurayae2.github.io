@@ -73,7 +73,7 @@ onUnmounted(() => observer?.disconnect())
           </h1>
 
           <p class="hero-lede">
-            五年 Web 前端，近两年专注 AI 产品的交互层。
+            五年 Web 前端，近年来专注 AI 产品的交互层。
             <br class="desktop-only" />
             把流式、Agent、RAG 做成能点的页面。
           </p>
@@ -128,7 +128,7 @@ onUnmounted(() => observer?.disconnect())
 
         <div class="about-grid">
           <div class="about-copy reveal" style="--d: 80ms">
-            <p>五年 Web 前端经验，近两年把精力放在 AI 产品的交互层：流式输出、工具调用、工作流编排、检索增强。</p>
+            <p>五年 Web 前端经验，近年来把精力放在 AI 产品的交互层：流式输出、工具调用、工作流编排、检索增强。</p>
             <p>我喜欢把复杂的系统拆成可理解、可操作、可验证的界面。比起“看起来很 AI”，我更在意它能不能真的被用起来。</p>
           </div>
 
@@ -359,7 +359,7 @@ onUnmounted(() => observer?.disconnect())
   font-family: var(--display);
   font-size: clamp(58px, 9.6vw, 148px);
   font-weight: 700;
-  line-height: 0.86;
+  line-height: 0.98;
   letter-spacing: -0.065em;
 }
 
