@@ -1,24 +1,16 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { RouterView } from 'vue-router'
+import CustomCursor from './components/CustomCursor.vue'
+import IntroOverlay from './components/IntroOverlay.vue'
+import ScrollProgress from './components/ScrollProgress.vue'
+</script>
 
 <template>
-  <header class="nav">
-    <router-link to="/">首页</router-link>
-    <router-link to="/articles">文章列表</router-link>
-    <router-link to="/about">关于我</router-link>
-  </header>
-  <router-view />
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="grain" aria-hidden="true" />
+  <div class="vignette" aria-hidden="true" />
+  <ScrollProgress />
+  <CustomCursor />
+  <IntroOverlay />
+  <RouterView />
 </template>
-<style>
-.nav {
-  padding: 16px;
-  background: #222;
-}
-.nav a {
-  color: #fff;
-  margin-right: 16px;
-  text-decoration: none;
-}
-a.router-link-active {
-  color: #42b983;
-}
-</style>
